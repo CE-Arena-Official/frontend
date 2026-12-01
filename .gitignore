@@ -6,3 +6,9 @@ index.html.backup
 .env.*
 !.env.example
 node_modules/
+
+# Generated and local files
+.firebase/
+.agents/
+public/
+skills-lock.json

@@ -1,0 +1,11 @@
+.git
+.github
+.firebase
+.agents
+.firebaserc
+firebase.json
+public
+node_modules
+.env
+.env.*
+*.log

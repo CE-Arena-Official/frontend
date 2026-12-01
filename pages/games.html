@@ -6,12 +6,14 @@
 <title>CE ARENA | Games</title>
 <link rel="stylesheet" href="/css/style.css">
 <link rel="stylesheet" href="/css/games.css">
-<link rel="stylesheet" href="/css/navbar.css"><link rel="stylesheet" href="/css/game-details.css?v=1"></head>
+<link rel="stylesheet" href="/css/navbar.css"><link rel="stylesheet" href="/css/game-details.css?v=1"><link rel="stylesheet" href="/css/arena-restoration.css?v=1">
+</head>
 <body>
-<header><a href="/" class="brand"><img src="/images/branding/ce-arena-horizontal.png" alt="CE ARENA" class="brand-logo"></a><nav><a href="/">Home</a><a href="/pages/about.html">About CE ARENA</a><a href="/pages/games.html">Games</a></nav></header>
+<header><a href="/" class="brand"><img src="/images/branding/ce-arena-horizontal.png" alt="CE ARENA" class="brand-logo"></a><nav aria-label="Main navigation"><a href="/">Home</a><a href="/pages/games.html" aria-current="page">Games</a><a href="https://cearenaofficial.pythonanywhere.com/tournaments/">Tournaments</a><a href="https://cearenaofficial.pythonanywhere.com/accounts/login/">Login</a><a href="https://cearenaofficial.pythonanywhere.com/dashboard/">My dashboard</a><a href="/pages/about.html">About</a></nav></header>
 <main>
 <section class="games-section">
 <h1>Trending Games</h1>
+<div id="ce-game-finder" class="ce-restore-finder" hidden><label for="ce-game-search">Search games by name, platform or category</label><input type="search" id="ce-game-search" placeholder="e.g. football, mobile, FPS" autocomplete="off"><p id="ce-game-count" aria-live="polite"></p></div>
 <div class="games-grid">
 <a href="/pages/games/dls.html" class="game-card">
 <h2>Dream League Soccer</h2>
@@ -29,5 +31,6 @@
 </section>
 </main>
 <footer>© 2026 CE ARENA. Play. Compete. Connect.</footer>
+<script defer src="/js/arena-game-finder.js?v=1"></script>
 </body>
 </html>

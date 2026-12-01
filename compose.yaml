@@ -1,0 +1,10 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ce-arena-frontend:v1
+    container_name: ce-arena-frontend
+    ports:
+      - "127.0.0.1:8095:80"
+    restart: unless-stopped
